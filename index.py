@@ -1,6 +1,6 @@
+# ---- this without list method  .. for loops ..
 
-
-# numbers = [1,2,3,4,5,6,7,8]  ---- this without list method  .. for loops ..
+# numbers = [1,2,3,4,5,6,7,8]  
 
 # result = []
 # for i in numbers :
@@ -9,7 +9,7 @@
 # print(result)
 
 
-# List  Comprehension ..   concise cheyyan list neyyy .
+# List  Comprehension .. 
 
 # numbers = [1,2,3,4,5]
 
@@ -27,6 +27,32 @@
 # words = ['cat' , 'apple' , 'dog']
 # result =[ i.upper()  for i in words]
 # print(result)
+
+# Dictionary comperhension ..
+
+# new_dict = {
+#     key_expression : value_expression
+#     for item in iterable
+#     if condition 
+# } 
+
+# numbers = [1 ,2 ,3 ,4]
+# result = {item : item + 5 for item in numbers }
+# print(result)
+
+# numbers = [1 ,2 ,3, 4 , 5 ,6 ,7]
+
+# result = {item : item  for item in numbers if item%2 == 0 }
+# print(result)
+
+
+
+
+
+    
+
+    
+
 
 
 
